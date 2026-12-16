@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<script>
+    // re-enter me for meta tags
+    let title = "spec ops: the line";
+    let description = "even the strongest men crack under pressure.";
+    let date = "2026-12-16";
+
+    // no need to re-enter anywhere
+    let notes = "";
+    let image = "images/spec ops - the line.webp";
+    let score = 8;
+    let developer = "Yager Development";
+    let publisher = "Take-Two";
+    let year = 2012;
+    let console = "ps3";
+    let backloggd = "https://backloggd.com/u/funkirbo/review/5709048/";
+    let ib = "https://infinitebacklog.net/users/funkirbo/reviews/spec-ops-the-line";
+
+    // gap for spacing
+    let content = `
+                <p>all military games have a single, core problem they have to solve: how much can you criticize the system without the game feeling tone-deaf?</p>
+<p>every one of these franchises - <em>call of duty</em>, <em>battlefield</em>, <em>spec ops</em> - have to, in some capacity, glorify the horrors of war. nobody in their right mind is really dying to play a game where your trench gets bombed and you die a gruesome, painful death. meaningfully discussing the ethics of the military-industrial-complex would alienate most of the crowd the genre targets. creating a power fantasy where you (and your platoon) run down enemy forces with reckless abandon is both completely unrealistic and absolutely insane. developers have to show some of the downsides, but they&#39;re also creating a game that has to sell copies to people who may not be willing to accept any anti-military messaging. there&#39;s not really a great solution to the problem, and even the best in the genre have very clear downsides; either the game comes off as propaganda, or it feels hypocritical.</p>
+<p><em>spec ops: the line</em> solves this problem by not really being about the military. the first major decision your protagonist, captain walker, makes is to disregard his orders to find and help civilians then leave. you fight anyone and everyone that gets in your way, whether it be insurgents, the lost platoon whose leader you&#39;re chasing after, members of the CIA, anybody who isn&#39;t immediately on your side is a villain who you must eliminate. full speed ahead, your goal is no longer to help, it&#39;s to find the leader of the platoon whose initial evacuation attempt went awry, consequences be damned.</p>
+<p>what walker does is disgustingly human. nobody is on his side, because he never picked a side. the insurgents shot first, so he killed the insurgents. then the damned 33rd platoon shot next, so he killed them too. the CIA helped him, so he stuck with them, only so that they had another friendly face. he leads both him and his 2 squad mates into a hell of his own creation, to solve a mystery they never needed to know the answer to.</p>
+<p>and once he realizes his folly, he refuses to turn back. he&#39;s &quot;too far gone&quot;, what they&#39;ve done is &quot;unforgivable&quot;, but their actions were in &quot;self-defense&quot; and they &quot;must keep pushing.&quot; it&#39;s all faux-inspirational bullshit to keep his mind off all the horrible situations that he led his men into. he continues to dig his rabbit hole deeper, and deeper, and deeper, losing himself, his team, his mind in the process, all for the sake of finding a truth he doesn&#39;t want to see.</p>
+<p>walker forces himself to become harder, tougher, more outwardly resilient. his mid-combat comms become more forceful, his executions more brutal. the plans he leads his crew into become less and less concrete. he spends more time punishing the enemy needlessly, putting himself at more risk. his motivations sour, despite his initially fair intentions.</p>
+<p>there are certain points where walker makes &quot;key decisions&quot; throughout the game. less yes or no questions, more moral choices, dilemmas that test your character. these do not affect anything other than what achievement you get. there is no consequence for shooting the civilians that harmed you, or killing the order-following soldier versus the thirsty civilian, or taking someone out early instead of letting them slowly burn to death under the weight of a truck.</p>
+<p>these don&#39;t change anything other than a line of dialogue or two. you will make them, and then move on, and the story will play out the same. you can choose to be a saint or a sinner, and the horrors of war will envelop you all the same.</p>
+<p>i think that&#39;s why <em>spec ops: the line</em> works so well as a war shooter: its focal point isn&#39;t on the big bad, it&#39;s how people fold under the pressure of the unrelenting enemy. your actions, good or bad, pile up on you, and you&#39;re given no time to think about what you&#39;ve done. there&#39;s very little time to spend being retrospective on the battlefield; you pause for even a second too long, and your head might be blown off your shoulders. leaders can&#39;t waver, they must push on.</p>
+<p>it&#39;s not without its flaws; the game struggles pretty heavily with subtlety, and it&#39;s not always the most engaging experience on the gameplay side (though that gets better as the story does). the first third of the game is pretty average as a whole, in all honesty. but if you&#39;re willing to put up with the late 2000s cover shooter formula for a couple of hours, <em>spec ops: the line</em> is pretty special.</p>
+            `;
+</script>
+<head>
+    <!-- change me (for sure) -->
+	<title id = "title">spec ops: the line</title>
+    <meta property = "og:title" content = "spec ops: the line">
+    
+    <meta name='description' id="description" content="even the strongest men crack under pressure.">
+    <meta property = "og:description" content = "even the strongest men crack under pressure.">
+
+    <meta name='date' id="date" content = "2026-12-16">
+    <meta name='keywords' content='review, fps, shooter'>
+
+    <meta property = "og:url" content = "https://funkirbo.net/reviews/spec%20ops%20-%20the%20line">
+    <meta property = "og:image" content = "https://funkirbo.net/reviews/images/spec ops - the line.webp">
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name='subject' content='gaming'>
+    <meta name="medium" content="blog">
+    <meta name="robots" content="index">
+    <link rel="icon" type="image/x-icon" href="../favicon.ico">
+    
+    <!-- change me if needed -->
+    <meta name='rating' content='General'>
+
+	<link href = "../style/css/bootstrap.min.css" rel = "stylesheet">
+    <script src = "../style/js/bootstrap.bundle.min.js"></script>
+    <link href = "../style/global.css" rel = "stylesheet">
+
+    <script src = "../style/js/customelements.js"></script>
+</head>
+
+<nav id = "navbar"></nav>
+<script>
+    let element = callNavOne(false, false, false, false, false);
+    document.getElementById("navbar").innerHTML = element;
+</script>
+
+<body id = "body"></body>
+<script>
+    generateReviewPage(
+            title,
+            notes,
+            description,
+            date,
+            image,
+            score,
+            developer,
+            publisher,
+            year,
+            console,
+            backloggd,
+            ib,
+            content
+    );
+    callBody();
+</script>
+
+<footer id = "footer"></footer>
+<script>
+    document.getElementById("footer").innerHTML = callFooter();
+</script>
+</html>
